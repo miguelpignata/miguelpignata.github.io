@@ -1,4 +1,3 @@
-/* Variáveis de tema dark com destaque ciano/índigo */
 :root {
     --bg-primary: #07080d;
     --bg-secondary: #11131f;
@@ -14,7 +13,6 @@
     --warning: #f59e0b;
 }
 
-/* Reset básico */
 * {
     margin: 0;
     padding: 0;
@@ -42,7 +40,6 @@ body {
     padding: 0 24px;
 }
 
-/* Cabeçalho com vidro fosco */
 header {
     position: sticky;
     top: 0;
@@ -109,7 +106,6 @@ nav ul li a:hover::after {
     width: 100%;
 }
 
-/* Estrutura das seções */
 section {
     padding: 84px 0;
     border-bottom: 1px solid var(--border-color);
@@ -133,7 +129,6 @@ section {
     color: var(--text-secondary);
 }
 
-/* Seção Sobre / Hero */
 .hero-section {
     padding: 105px 0;
 }
@@ -196,7 +191,6 @@ section {
     flex-wrap: wrap;
 }
 
-/* Botões */
 .btn-primary, .btn-secondary {
     display: inline-flex;
     align-items: center;
@@ -233,7 +227,6 @@ section {
     transform: translateY(-2px);
 }
 
-/* Nova seção de Habilidades */
 .habilidades-grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
@@ -322,7 +315,6 @@ section {
     background: linear-gradient(90deg, var(--accent), var(--accent-secondary));
 }
 
-/* Grade de cards (Formação e Projetos) */
 .cards {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -411,7 +403,6 @@ section {
     gap: 8px;
 }
 
-/* Seção Experiência */
 .experiencia-box {
     display: flex;
     flex-direction: column;
@@ -463,7 +454,6 @@ section {
     font-weight: 600;
 }
 
-/* Seção Hobbies */
 .hobbies-container {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
@@ -500,7 +490,6 @@ section {
     font-size: 14px;
 }
 
-/* Seção Contato e Redes Sociais */
 .contato-grid {
     display: grid;
     grid-template-columns: 1.4fr 1fr;
@@ -607,7 +596,6 @@ footer {
     color: var(--text-secondary);
 }
 
-/* Modal de Certificados */
 .modal-overlay {
     position: fixed;
     inset: 0;
@@ -714,7 +702,6 @@ footer {
     justify-content: flex-end;
 }
 
-/* Responsividade */
 @media (max-width: 960px) {
     .habilidades-grid {
         grid-template-columns: 1fr;

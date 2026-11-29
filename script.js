@@ -1,4 +1,3 @@
-
 const dadosFormacoes = {
     fundamental: {
         titulo: "Ensino Fundamental de 9 Anos",
@@ -6,56 +5,40 @@ const dadosFormacoes = {
         status: "Concluído",
         classeStatus: "concluido",
         descricao: "Conclusão integral do Ensino Fundamental, desenvolvendo raciocínio lógico, comunicação e base multidisciplinar.",
-        imagem: "imagens/certificado-fundamental.jpg" // Coloque o arquivo aqui
+        imagem: "imagens/certificado-fundamental.jpg" 
     },
-    quimica: {
-        titulo: "Curso de Química",
+    quimica_geral: {
+        titulo: "Curso de Química Geral",
         instituicao: "Formação Complementar",
         status: "Concluído",
         classeStatus: "concluido",
         descricao: "Curso focado nos princípios fundamentais da química geral, reações e análise laboratorial.",
-        imagem: "imagens/quimica_geral.png"
+        imagem: "Imagens/quimica_geral.png"
     },
-        quimica: {
-        titulo: "Curso de Química",
+    quimica_ambiental: {
+        titulo: "Curso de Química Ambiental",
         instituicao: "Formação Complementar",
         status: "Concluído",
         classeStatus: "concluido",
         descricao: "Aprofundamento teórico e prático nos fundamentos de meio ambiente, condições dos aquíferos e camadas de ozônio.",
-        imagem: "imagens/quimica_ambiemntal.png"
+        imagem: "Imagens/quimica_ambiental.png"
     },
         servicenow: {
         titulo: "Desenvolvimento e Análise ServiceNow",
-        instituicao: "ServiceNow / Formação Técnica",
+        instituicao: "ServiceNow",
         status: "Concluído",
         classeStatus: "concluido",
         descricao: "Capacitação na plataforma ServiceNow para automação de fluxos de trabalho, administração de instâncias e preparação para certificação.",
         imagem: "imagens/servicenow.png"
     },
-    medio: {
-        titulo: "Ensino Médio",
-        instituicao: "SESI Amparo",
-        status: "Em andamento",
-        classeStatus: "andamento",
-        descricao: "Cursando o Ensino Médio com foco em preparação acadêmica para o ensino superior e integração com o ensino técnico.",
-
-    },
-    senai: {
-        titulo: "Técnico em Desenvolvimento de Sistemas",
-        instituicao: "SENAI",
-        status: "Em andamento",
-        classeStatus: "andamento",
-        descricao: "Formação técnica abrangendo lógica de programação, front-end, back-end (Node.js), bancos de dados relacionais e metodologias ágeis.",
-        imagem: "imagens/certificado-senai.jpg" // Coloque o arquivo aqui
-    },
-    ingles: {
-        titulo: "Aperfeiçoamento da Língua Inglesa",
-        instituicao: "Curso Extracurricular",
-        status: "Em andamento",
-        classeStatus: "andamento",
-        descricao: "Desenvolvimento de leitura técnica, conversação e compreensão auditiva voltadas ao mercado global de tecnologia.",
-        imagem: "imagens/certificado-ingles.jpg" // Coloque o arquivo aqui
-    }
+        ia_github: {
+        titulo: "IA no GitHub",
+        instituicao: "GitHub / Formação Complementar",
+        status: "Concluído",
+        classeStatus: "concluido",
+        descricao: "Aplicação de recursos de inteligência artificial no desenvolvimento, revisão e organização de projetos no GitHub.",
+        imagem: "Imagens/IA_no_github.png"
+}
 };
 
 const modal = document.getElementById("modal-certificado");

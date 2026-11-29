@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Miguel Pignata</title>
+    <title >Miguel Pignata</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g3' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%2338bdf8'/%3E%3Cstop offset='100%25' stop-color='%23818cf8'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%23090b14'/%3E%3Cpath d='M15 56c1.5-8.5 8.5-14 17-14s15.5 5.5 17 14' fill='url(%23g3)'/%3E%3Ccircle cx='32' cy='31' r='11.5' fill='%23e2e8f0'/%3E%3Cpath d='M19 25c0-8.5 6-14 13-14s13 5.5 13 14H19z' fill='url(%23g3)'/%3E%3Cpath d='M29 25h21c1.5 0 2 2 0.5 2.8-5 2.5-13 2.7-21.5 1.2z' fill='%2338bdf8'/%3E%3Ccircle cx='27.5' cy='32.5' r='1.8' fill='%23090b14'/%3E%3Ccircle cx='36.5' cy='32.5' r='1.8' fill='%23090b14'/%3E%3Cpath d='M28.5 37.5c1.8 1.8 5.2 1.8 7 0' fill='none' stroke='%23090b14' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -35,7 +36,7 @@
             <div class="container">
                 <div class="sobre-mim">
                     <div class="foto-wrapper">
-                        <img src="imagens/eu.jpg" class="foto-perfil" alt="Foto de perfil de Miguel Cardoso Pignata">
+                        <img src="imagens/eu.jpg" class="foto-perfil" alt="Foto de perfil">
                     </div>
 
                     <div class="sobre-informacoes">
@@ -201,7 +202,7 @@
                         <span class="ver-certificado"><i class="fa-solid fa-award"></i> Ver Certificado</span>
                     </div>
 
-                    <div class="card card-clicavel" data-cert="quimica">
+                    <div class="card card-clicavel" data-cert="quimica_geral">
                         <div class="card-top">
                             <i class="fa-solid fa-flask-vial"></i>
                             <span class="status concluido">Concluído</span>
@@ -211,7 +212,7 @@
                         <span class="ver-certificado"><i class="fa-solid fa-award"></i> Ver Certificado</span>
                     </div>
 
-                     <div class="card card-clicavel" data-cert="quimica">
+                     <div class="card card-clicavel" data-cert="quimica_ambiental">
                         <div class="card-top">
                             <i class="fa-solid fa-flask-vial"></i>
                             <span class="status concluido">Concluído</span>
@@ -224,12 +225,23 @@
                      <div class="card card-clicavel" data-cert="servicenow">
                         <div class="card-top">
                             <i class="fa-solid fa-laptop-code"></i>
-                            <span class="status andamento"><i class="fa-regular fa-hourglass-half"></i>Concluído</span>
+                            <span class="status concluido"><i class="fa-regular fa-hourglass-half"></i>Concluído</span>
                         </div>
                         <h3>ServiceNow</h3>
                         <p>Desenvolvimento, administração e análise de sistemas na plataforma ServiceNow visando certificação oficial.</p>
                         <span class="ver-certificado"><i class="fa-solid fa-award"></i> Ver Progresso</span>
                     </div>
+
+                
+                <div class="card card-clicavel" data-cert="ia_github">
+                    <div class="card-top">
+                        <i class="fa-solid fa-robot"></i>
+                        <span class="status card-status concluido">Concluído</span>
+                    </div>
+                    <h3>IA no GitHub</h3>
+                    <p>Curso prático sobre uso de inteligência artificial no fluxo de desenvolvimento e produtividade no GitHub.</p>
+                    <span class="ver-certificado"><i class="fa-solid fa-award"></i> Ver Certificado</span>
+                </div>
 
                     <div class="card card-clicavel" data-cert="medio">
                         <div class="card-top">
@@ -238,7 +250,6 @@
                         </div>
                         <h3>Ensino Médio</h3>
                         <p>Formação regular em andamento com foco em ingresso universitário e preparação para o mercado.</p>
-                        <span class="ver-certificado"><i class="fa-solid fa-file-lines"></i> Ver Comprovante</span>
                     </div>
 
                     <div class="card card-clicavel" data-cert="senai">
@@ -248,7 +259,6 @@
                         </div>
                         <h3>Desenvolvimento de Sistemas - SENAI</h3>
                         <p>Formação técnica voltada para programação, desenvolvimento Full Stack, banco de dados e arquitetura de projetos.</p>
-                        <span class="ver-certificado"><i class="fa-solid fa-award"></i> Ver Detalhes / Certificados</span>
                     </div>
 
                     <div class="card card-clicavel" data-cert="ingles">
@@ -258,7 +268,7 @@
                         </div>
                         <h3>Aperfeiçoamento do Inglês</h3>
                         <p>Estudos extracurriculares focados em fluência técnica e comunicação internacional.</p>
-                        <span class="ver-certificado"><i class="fa-solid fa-award"></i> Ver Certificado</span>
+
                     </div>
                 </div>
             </div>
@@ -271,7 +281,7 @@
                     <p>Iniciativas lideradas e desenvolvidas na prática</p>
                 </div>
                 <div class="cards">
-                    <a href="https://github.com/miguelpignata" target="_blank" rel="noopener noreferrer" class="card card-link">
+                    <a href="https://github.com/miguelpignata/sesi_movea" target="_blank" rel="noopener noreferrer" class="card card-link">
                         <div class="card-top">
                             <i class="fa-solid fa-heart-pulse"></i>
                             <span class="tag-projeto">Liderança</span>
