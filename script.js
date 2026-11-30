@@ -1,11 +1,11 @@
 const dadosFormacoes = {
     fundamental: {
         titulo: "Ensino Fundamental de 9 Anos",
-        instituicao: "Formação Básica Concluída",
+        instituicao: "SESI",
         status: "Concluído",
         classeStatus: "concluido",
         descricao: "Conclusão integral do Ensino Fundamental, desenvolvendo raciocínio lógico, comunicação e base multidisciplinar.",
-        imagem: "imagens/certificado-fundamental.jpg" 
+        imagem: "imagens/certificado9ano.jpeg" 
     },
     quimica_geral: {
         titulo: "Curso de Química Geral",
@@ -38,7 +38,15 @@ const dadosFormacoes = {
         classeStatus: "concluido",
         descricao: "Aplicação de recursos de inteligência artificial no desenvolvimento, revisão e organização de projetos no GitHub.",
         imagem: "Imagens/IA_no_github.png"
-}
+    },
+        intersesi2024: {
+        titulo: "Intersesi 2024",
+        instituicao: "SESI",
+        status: "Concluído",
+        classeStatus: "concluido",
+        descricao: "Certificado de honra ao mérito em reconhecimento ao empenho e dedicação, contribuindo coletivamente para o time",
+        imagem: "Imagens/intersesi2024.jpeg"
+    }
 };
 
 const modal = document.getElementById("modal-certificado");
