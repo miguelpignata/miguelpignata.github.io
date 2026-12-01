@@ -5,7 +5,7 @@ const dadosFormacoes = {
         status: "Concluído",
         classeStatus: "concluido",
         descricao: "Conclusão integral do Ensino Fundamental, desenvolvendo raciocínio lógico, comunicação e base multidisciplinar.",
-        imagem: "imagens/certificado9ano.jpeg" 
+        imagem: "imagens/fundamental.png" 
     },
     quimica_geral: {
         titulo: "Curso de Química Geral",
