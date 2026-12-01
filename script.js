@@ -5,7 +5,7 @@ const dadosFormacoes = {
         status: "Concluído",
         classeStatus: "concluido",
         descricao: "Conclusão integral do Ensino Fundamental, desenvolvendo raciocínio lógico, comunicação e base multidisciplinar.",
-        imagem: "imagens/fundamental.png" 
+        imagem: "https://raw.githubusercontent.com/miguelpignata/miguelpignata.github.io/refs/heads/main/Imagens/fundamental.png" 
     },
     quimica_geral: {
         titulo: "Curso de Química Geral",
@@ -29,7 +29,7 @@ const dadosFormacoes = {
         status: "Concluído",
         classeStatus: "concluido",
         descricao: "Capacitação na plataforma ServiceNow para automação de fluxos de trabalho, administração de instâncias e preparação para certificação.",
-        imagem: "imagens/servicenow.png"
+        imagem: "https://raw.githubusercontent.com/miguelpignata/miguelpignata.github.io/refs/heads/main/Imagens/servicenow.png"
     },
         ia_github: {
         titulo: "IA no GitHub",
